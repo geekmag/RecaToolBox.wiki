@@ -1,4 +1,4 @@
-[RecaToolbox](http://www.geekmag.fr/recatoolbox/) est un utilitaire qui facilite la configuration de la distribution [RECALBOX](https://www.recalbox.com/) dédié au retrogaming. (projet dispo sur [GitHub](https://github.com/recalbox/))
+[RecaToolbox](http://www.geekmag.fr/recatoolbox/) est un utilitaire qui facilite la configuration de la distribution [RECALBOX](https://www.recalbox.com/) dédié au retrogaming. (projet dispo sur [GitLab](https://gitlab.com/recalbox/recalbox/))
 
 Pour faire l’installation de la toolbox, suivez les étapes suivante:
 
