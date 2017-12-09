@@ -10,7 +10,7 @@ cd /recalbox/share/extractions/
 4. Ajouter les droits en exécutions
 chmod +x install_menu.sh
 
-5. lancer l’installation en tapant point espace point slash comme ci-dessous
+5. lancer l’installation en tapant la commande ci-dessous
 **. ./install_menu.sh**
 6. tapez : menu puis faire Entrée
 
