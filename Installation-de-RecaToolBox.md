@@ -14,6 +14,7 @@ ex: \\\RECALBOX\share\extractions
 3. Allez dans le dossier avec la commande:
 
 ``` cd /recalbox/share/extractions/ ```
+
 4. Ajouter les droits en exécutions
 
 ``` chmod +x install_menu.sh ```
