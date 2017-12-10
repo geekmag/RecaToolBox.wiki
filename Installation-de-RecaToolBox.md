@@ -21,7 +21,7 @@ ex: \\\RECALBOX\share\extractions
 
 5. lancer l’installation en tapant la commande ci-dessous:
 
-``` **. ./install_menu.sh** ```
+``` . ./install_menu.sh ```
 
 6. tapez : menu puis faire Entrée
 
