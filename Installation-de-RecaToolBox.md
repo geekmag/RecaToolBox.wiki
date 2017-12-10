@@ -12,6 +12,7 @@ password: recalboxroot
 ex: \\\RECALBOX\share\extractions
 2. Connectez vous avec Putty sur la console linux
 3. Allez dans le dossier avec la commande:
+
 ``` cd /recalbox/share/extractions/ ```
 4. Ajouter les droits en exécutions
 
@@ -20,6 +21,7 @@ ex: \\\RECALBOX\share\extractions
 5. lancer l’installation en tapant la commande ci-dessous:
 
 ``` **. ./install_menu.sh** ```
+
 6. tapez : menu puis faire Entrée
 
 Et voilà 🙂
