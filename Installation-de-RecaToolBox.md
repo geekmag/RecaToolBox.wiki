@@ -1,6 +1,6 @@
 
 Pour faire l’installation de la toolbox, suivez les étapes suivante:
-Connectez vous à la console Linux de Recalbox à l'aide de Putty
+Connectez vous à la console Linux de Recalbox à l'aide de Putty (voir [tuto ici](https://github.com/geekmag/RecaToolBox/wiki/Putty:-se-connecter-%C3%A0-Recalbox)
 
 login: root
 
