@@ -1,5 +1,8 @@
 
 Pour faire l’installation de la toolbox, suivez les étapes suivante:
+Connectez vous à la console Linux à l'aide de Putty
+login: root
+password: recalboxroot
 
 ![Putty Install RecaToolbox](http://www.geekmag.fr/blog/wp-content/uploads/2017/12/Install_Putty.jpg)
 
