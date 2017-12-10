@@ -2,5 +2,5 @@
 
 Vous pouvez consulter [cette page](https://github.com/geekmag/RecaToolBox/wiki/Fonctionnalit%C3%A9s:-pr%C3%A9sentation-des-options-disponibles-dans-RecaToolBox) pour la liste complète des fonctionnalité de la RecaTolBox
 
-Pour installer la RecaToolBox, suivez le [tuto ici](https://github.com/geekmag/RecaToolBox/wiki/Installation-de-RecaToolBox)
+Pour installer la RecaToolBox, téléchargez la dernière version depuis [cette page](http://www.geekmag.fr/recatoolbox/) puis suivez le [tuto ici](https://github.com/geekmag/RecaToolBox/wiki/Installation-de-RecaToolBox)
 
