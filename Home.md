@@ -4,3 +4,5 @@ Vous pouvez consulter [cette page](https://github.com/geekmag/RecaToolBox/wiki/F
 
 Pour installer la RecaToolBox, téléchargez la dernière version depuis [cette page](http://www.geekmag.fr/recatoolbox/) puis suivez le [tuto ici](https://github.com/geekmag/RecaToolBox/wiki/Installation-de-RecaToolBox)
 
+RecaToolBox est une sorte d'Add-on qui se greffe sur la Recalbox.
+La RecaToolBox fonctionne indépendamment de vore PC/OS. Vous pouvez donc l'utiliser aussi bien depuis Windows, Mac OS ou Linux.
