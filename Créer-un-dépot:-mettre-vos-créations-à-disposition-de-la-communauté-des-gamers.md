@@ -11,11 +11,15 @@ Rien de compliqué! Un simple fichier texte avec les liens catégorisés suivant
 Créer un simple fichier .txt (avec Notepad par exemple si vous êtes sous Windows) et mettez le contenu suivant de dans:
 
 THEMES	http://mondomaine.fr/arborescence-ftp/themes.tar
+
 BIOS	http://mondomaine.fr/arborescence-ftp/bios.tar
+
 ROMS	http://mondomaine.fr/arborescence-ftp/roms.tar
+
 VIDEOS	http://mondomaine.fr/arborescence-ftp/videos.tar
 
-Les URL indiquées dans le fichier doivent être valide et correspondre à l'endroit ou vous avez mise en ligne vos 4 fichiers .tar (themes, bios, roms, video)
+
+Les URL indiquées dans le fichier doivent être valide et correspondre à l'endroit ou vous avez mise en ligne vos 4 fichiers .tar (themes, bios, roms, video) ATTENTION: il est important de faire un saut de ligne en fin de fichier, pour avoir une ligne vide.
 
 Enregistrer votre fichier, exemple:
 depot_speudo.txt
