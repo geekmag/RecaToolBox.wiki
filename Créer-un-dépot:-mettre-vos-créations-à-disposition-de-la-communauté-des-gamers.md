@@ -36,7 +36,7 @@ Vous trouverez ci-dessous un exemple pour chacun des types de ressources du form
 * des (packs de) ROMS: voir cette page
 * des packs de BIOS: voir cette page
 * des vidéos d'intro: voir cette page
-* des thèmes: voir cette page
+* des thèmes: voir [cette page](https://github.com/geekmag/RecaToolBox/wiki/Mise-%C3%A0-disposition-de-th%C3%A8mes)
 * ...
 
 
