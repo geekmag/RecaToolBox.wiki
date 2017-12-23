@@ -19,7 +19,7 @@ ROMS	http://mondomaine.fr/arborescence-ftp/roms.tar
 VIDEOS	http://mondomaine.fr/arborescence-ftp/videos.tar
 
 
-Les URL indiquées dans le fichier doivent être valide et correspondre à l'endroit ou vous avez mise en ligne vos 4 fichiers .tar (themes, bios, roms, video) ATTENTION: il est important de faire un saut de ligne en fin de fichier, pour avoir une ligne vide.
+Les URL indiquées dans le fichier doivent être valides et correspondre à l'endroit ou vous avez mis en ligne vos 4 fichiers .tar (themes, bios, roms, video). Il est tout à fait possible d'en mettre plus, ou de ne mettre que l'une ou l'autre des catégories. ATTENTION: il est important de faire un saut de ligne en fin de fichier, pour avoir une ligne vide.
 
 Enregistrer votre fichier, exemple:
 depot_speudo.txt
@@ -29,6 +29,15 @@ Votre dépôt spécial RecaToolbox est en place! 😃
 
 Toute la communauté pourra maintenant télécharger automatiquement vos créations. ;)
 Vous aurez juste à fournir l'adresse de votre dépôt dans un autre fichier txt (voir explication sur [cette page](https://github.com/geekmag/RecaToolBox/wiki/Ajouter-un-d%C3%A9p%C3%B4t-%C3%A0-votre-RecaToolBox) de Wiki)
+
+Le contenu des fichiers tar à déposer doit être un ensemble de fichiers textes, chacun représentant une ressource, c'est à dire un thème, un pack de BIOS, etc...
+
+Vous trouverez ci-dessous un exemple pour chacun des types de ressources du format attendu:
+* des (packs de) ROMS: voir cette page
+* des packs de BIOS: voir cette page
+* des vidéos d'intro: voir cette page
+* des thèmes: voir cette page
+* ...
 
 
 
