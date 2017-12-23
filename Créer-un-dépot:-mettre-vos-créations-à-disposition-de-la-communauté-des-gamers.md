@@ -1,8 +1,8 @@
-Vous avez créez un contenu sympa pour Recalbox (ex: un thème) et vous souhaitez le diffuser facilement à toute la communauté des retrogamers? Alors n'attendez plus et créez votre dépôt :) 
+Vous avez créé un contenu sympa pour Recalbox (ex: un thème) et vous souhaitez le diffuser facilement à toute la communauté des retrogamers? Alors n'attendez plus et créez votre dépôt :) 
 
 **Un dépôt qu'est-ce que c'est?**
 
-Un dépôt est un serveur qui contient des packages regroupant divers type de contenu: Thèmes, Bios, ROM, vidéo d'intro, Bezel... L'avantage du dépôt est de permettre l'installation d'un de ces contenu très simplement. En effet, l'installation va se faire via la RecaToolBox qui va télécharger directement sur Internet ce que l’utilisateur a choisi comme ressources disponible à travers le menu.
+Un dépôt est un serveur qui contient des packages regroupant divers types de contenu: Thèmes, Bios, ROM, vidéo d'intro, Bezel... L'avantage du dépôt est de permettre l'installation d'un de ces contenus très simplement. En effet, l'installation va se faire via la RecaToolBox qui va télécharger directement sur Internet ce que l’utilisateur a choisi comme ressources disponible à travers le menu.
 
 **Comment mettre en ligne mon dépôt?**
 
@@ -28,7 +28,7 @@ Il ne vous reste plus qu'à transférer ce fichier sur votre FTP à l'endroit de
 Votre dépôt spécial RecaToolbox est en place! 😃
 
 Toute la communauté pourra maintenant télécharger automatiquement vos créations. ;)
-Vous aurez juste à fournir l'adresse de votre dépôt dans un autre fichier txt (voir explication sur cette page de Wiki)
+Vous aurez juste à fournir l'adresse de votre dépôt dans un autre fichier txt (voir explication sur [cette page](https://github.com/geekmag/RecaToolBox/wiki/Ajouter-un-d%C3%A9p%C3%B4t-%C3%A0-votre-RecaToolBox) de Wiki)
 
 
 
