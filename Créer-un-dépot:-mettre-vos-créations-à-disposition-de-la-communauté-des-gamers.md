@@ -35,7 +35,7 @@ Le contenu des fichiers tar à déposer doit être un ensemble de fichiers texte
 Vous trouverez ci-dessous un exemple pour chacun des types de ressources du format attendu:
 * des (packs de) ROMS: voir cette page
 * des packs de BIOS: voir cette page
-* des vidéos d'intro: voir cette page
+* des vidéos d'intro: voir [cette page](https://github.com/geekmag/RecaToolBox/wiki/Mise-%C3%A0-disposition-de-vid%C3%A9os-d'intro)
 * des thèmes: voir [cette page](https://github.com/geekmag/RecaToolBox/wiki/Mise-%C3%A0-disposition-de-th%C3%A8mes)
 * ...
 
